@@ -1,0 +1,6 @@
+token
+.venv/
+__pycache__/
+Marwan HQ.js
+preview.png
+*.pyc
